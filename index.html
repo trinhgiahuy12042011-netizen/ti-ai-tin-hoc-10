@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7ff">
+  <title>Tí AI – Trợ lý Tin học 10</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="brand"><span class="brand-mark">✦</span><span>Tí AI</span></div>
+        <button class="icon-btn mobile-close" id="close-sidebar-btn" aria-label="Đóng menu">×</button>
+      </div>
+      <button class="new-chat-btn" id="new-chat-btn"><span>＋</span> Cuộc trò chuyện mới</button>
+      <div class="side-label">CHẾ ĐỘ HỌC NHANH</div>
+      <button class="mode-btn" data-prompt="Hãy giải thích cho tớ một kiến thức Tin học 10 bằng ví dụ dễ hiểu.">💡 Học kiến thức</button>
+      <button class="mode-btn" data-prompt="Hãy tạo cho tớ 5 câu hỏi trắc nghiệm Tin học 10, hỏi từng câu một và chấm điểm nhé.">📝 Luyện trắc nghiệm</button>
+      <button class="mode-btn" data-prompt="Giúp tớ lập kế hoạch ôn tập Tin học trong 7 ngày. Hãy hỏi tớ những thông tin cần thiết trước nhé.">📅 Kế hoạch ôn tập</button>
+      <div class="sidebar-note">
+        <div class="note-icon">🛡️</div>
+        <strong>Học thông minh, hiểu bản chất</strong>
+        <p>Tí AI có thể mắc lỗi. Hãy kiểm tra lại kiến thức quan trọng với sách giáo khoa và giáo viên nhé.</p>
+      </div>
+      <div class="sidebar-footer">Dự án AI – Tin học 10</div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn menu-btn" id="open-sidebar-btn" aria-label="Mở menu">☰</button>
+          <div class="mini-brand"><span class="mini-logo">✦</span><div><strong>Tí AI</strong><small>Trợ lý học tập Tin học 10</small></div></div>
+        </div>
+        <button class="top-new-chat" id="header-new-chat">＋ <span>Chat mới</span></button>
+      </header>
+
+      <section class="chat-area">
+        <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+        <div class="suggestions-wrap" id="suggestions-wrap">
+          <p class="suggestion-heading">Thử hỏi Tí AI nhé</p>
+          <div class="suggestions">
+            <button class="suggestion-chip" data-text="Giải thích cho tớ hệ nhị phân là gì bằng ví dụ dễ hiểu.">💡 Hệ nhị phân là gì?</button>
+            <button class="suggestion-chip" data-text="Tạo cho tớ 5 câu hỏi trắc nghiệm Tin học 10.">📝 Kiểm tra kiến thức</button>
+            <button class="suggestion-chip" data-text="Hướng dẫn tớ cách bắt đầu học Python nhé.">🐍 Bắt đầu học Python</button>
+            <button class="suggestion-chip" data-text="Lập cho tớ kế hoạch ôn tập Tin học trong 7 ngày.">📅 Lập kế hoạch học</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="composer-area">
+        <form class="chat-form" id="chat-form">
+          <textarea id="user-input" rows="1" maxlength="10000" placeholder="Nhắn tin cho Tí AI..." aria-label="Tin nhắn"></textarea>
+          <button class="send-btn" id="send-btn" type="submit" aria-label="Gửi tin nhắn">➤</button>
+        </form>
+        <p class="disclaimer">Tí AI có thể mắc lỗi. Hãy kiểm chứng thông tin quan trọng.</p>
+      </footer>
+    </main>
+  </div>
+  <script src="/script.js"></script>
+</body>
+</html>
