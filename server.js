@@ -15,7 +15,7 @@ if (!process.env.GEMINI_API_KEY) {
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
 app.use(express.json({ limit: "1mb" }));
-app.use(express.static("public"));
+app.use(express.static("."));
 
 const SYSTEM_INSTRUCTION = `
 Bạn là Tí AI – người bạn đồng hành học tập môn Tin học dành cho học sinh lớp 10.
